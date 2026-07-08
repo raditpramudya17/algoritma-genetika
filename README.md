@@ -1,1 +1,5 @@
 # algoritma-genetika
+
+RADIT PRAMUDYA DARMAWAN 
+105841107924
+4-C
